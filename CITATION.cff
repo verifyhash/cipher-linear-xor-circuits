@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use these circuits, please cite them as below."
+title: "Symmetric-Cipher Linear-Layer XOR Circuits: Anubis/CLEFIA M0 (91 XOR, Depth 6), CLEFIA M1 (101 XOR, Depth 7), and ARIA Diffusion (384 XOR, Depth 4)"
+type: software
+authors:
+  - name: "VerifyHash"
+    website: "https://verifyhash.com"
+version: "1.0.0"
+date-released: "2026-12-11"
+license: MIT
+repository-code: "https://github.com/verifyhash/cipher-linear-xor-circuits"
+abstract: "Machine-verified two-input XOR straight-line programs (g-XOR circuits) for the involutory linear diffusion layers of Anubis / CLEFIA M0 (91 XOR, depth 6), CLEFIA M1 (101 XOR, depth 7), and ARIA (384 XOR, depth 4), improving on the NIST Circuit Complexity collection (usnistgov/Circuits) in both gate count and depth, with a zero-dependency symbolic GF(2) verifier and SHA-256 manifest."
+keywords:
+  - linear layer
+  - XOR circuit
+  - straight-line program
+  - Anubis
+  - CLEFIA
+  - ARIA
+  - MDS matrix
+  - symmetric cryptography
+references:
+  - type: article
+    title: "Optimizing Implementations of Linear Layers"
+    authors:
+      - family-names: "Xiang"
+        given-names: "Zejun"
+      - family-names: "Zeng"
+        given-names: "Xiangyong"
+      - family-names: "Lin"
+        given-names: "Da"
+      - family-names: "Bao"
+        given-names: "Zhenzhen"
+      - family-names: "Zhang"
+        given-names: "Shasha"
+    journal: "IACR Transactions on Symmetric Cryptology"
+    year: 2020
+    doi: "10.13154/tosc.v2020.i2.120-145"
+  - type: conference-paper
+    title: "A Framework to Optimize Implementations of Matrices"
+    authors:
+      - family-names: "Lin"
+        given-names: "Da"
+      - family-names: "Xiang"
+        given-names: "Zejun"
+      - family-names: "Zeng"
+        given-names: "Xiangyong"
+      - family-names: "Zhang"
+        given-names: "Shasha"
+    year: 2021

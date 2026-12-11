@@ -1,0 +1,23 @@
+{
+  "title": "Symmetric-Cipher Linear-Layer XOR Circuits: Anubis/CLEFIA M0 (91 XOR, Depth 6), CLEFIA M1 (101 XOR, Depth 7), and ARIA Diffusion (384 XOR, Depth 4)",
+  "upload_type": "software",
+  "description": "<p>Explicit, machine-verified two-input XOR (g-XOR) straight-line programs for three standardized involutory block-cipher linear diffusion layers:</p><ul><li><strong>Anubis / CLEFIA M0 (32x32, GF(2^8) mod 0x11d):</strong> 91 XOR gates at depth 6 (vs. 98 XOR at depth 9 in NIST usnistgov/Circuits / Xiang et al. ToSC 2020, and 96 g-XOR in Lin et al. CT-RSA 2021).</li><li><strong>CLEFIA M1 (32x32, GF(2^8) mod 0x11d):</strong> 101 XOR gates at depth 7 (vs. 103 XOR at depth 10 in NIST usnistgov/Circuits / Xiang et al. ToSC 2020).</li><li><strong>ARIA 128x128 Diffusion Layer A (RFC 5794 Section 2.4.3):</strong> 384 XOR gates at depth 4 (48 byte-XOR lifted identically across 8 bit-planes, vs. 387 XOR at depth 7 in NIST usnistgov/Circuits).</li></ul><p>Includes a zero-dependency Python 3 symbolic GF(2) verifier proving exactness over all 2^32 / 2^128 inputs, involution checks, concrete vector tests, must-fail mutation controls, and SHA-256 checksums.</p>",
+  "creators": [
+    {
+      "name": "VerifyHash"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "linear layer",
+    "XOR circuit",
+    "g-XOR",
+    "straight-line program",
+    "Anubis",
+    "CLEFIA",
+    "ARIA",
+    "MDS matrix",
+    "symmetric cryptography"
+  ],
+  "version": "1.0.0"
+}
